@@ -1,0 +1,2 @@
+body > main > section.courses.bg-silver > div > div.section-box > div > ul > li:nth-child(2)
+body > main > section.courses.bg-silver > div > div.section-box > div > ul > li:nth-child(5)
